@@ -10,7 +10,7 @@ What it does, all in memory:
      --decimate-over triangles (crops, survivor, suit rack) are reduced to --decimate-to with a Decimate modifier.
      --detail game: regenerates every asset at the browser game's flat-shaded detail level instead;
      --detail mid: like render (keeps the meshes in the file), for a map built at the stylized medium-poly tier by
-     grand_colony/scripts/build_tier_map.py --lod mid (faceted, ~24-sided round parts; see skill stylized-medium-poly-map);
+     grand_colony/scripts/build_tier_map.py --lod mid (faceted, ~24-sided round parts; see skill faceted-poly-style);
   3. writes a per-corner colour attribute  gc_cav = (cavity, rounded-edge flag, part random, 1)  from the mesh's own
      curvature and the gc_edge / gc_part face attributes the build scripts store. The Godot surface shader uses it for
      grime, edge wear and per-part variation, as the Blender materials do. No texture is baked;

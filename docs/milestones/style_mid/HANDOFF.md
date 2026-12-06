@@ -4,7 +4,7 @@ Owner request: upscale the map from low poly to a stylized medium / medium-high 
 (~24 x 16) for the polygon level, a faceted character sheet for the detail level and a faceted low-poly landscape for
 the art style; keep Godot's materials and colour grading; rebuild everything including terrain and rocks; do it as a
 reusable workflow. The full recipe, numbers and gotchas are the project skill
-`G:\nasa app\.claude\skills\stylized-medium-poly-map\SKILL.md`.
+`G:\nasa app\.claude\skills\faceted-poly-style\SKILL.md`.
 
 ## What changed in this repo
 

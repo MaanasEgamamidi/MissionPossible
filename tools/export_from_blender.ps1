@@ -1,6 +1,6 @@
 # Reproducible derivative export: source .blend -> assets/colony/*.glb + data/*.json. The source file is never saved.
 #   & "G:\nasa app\mars_colony_godot\tools\export_from_blender.ps1" [-Blend <path>] [-Report <dir>] [-Project <dir>] [-Detail render|game|mid]
-#   -Detail mid: export a map built at the stylized medium-poly tier (grand_colony\scripts\build_tier_map.py, skill stylized-medium-poly-map)
+#   -Detail mid: export a map built at the stylized medium-poly tier (grand_colony\scripts\build_tier_map.py, skill faceted-poly-style)
 param([string]$Blend = "G:\nasa app\grand_colony\grand_colony.blend",
       [string]$Project = "G:\nasa app\mars_colony_godot",
       [string]$Report = "G:\nasa app\mars_colony_godot\docs\milestones\02_import\evidence\export",
