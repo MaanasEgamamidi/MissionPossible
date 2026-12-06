@@ -1,11 +1,11 @@
 {
  "ok": true,
- "started": "2026-12-05 23:54:56",
+ "started": "2026-12-06 10:52:58",
  "detail": "mid",
  "source": {
   "blend": "G:\\nasa app\\grand_colony_mid\\grand_colony_mid_intact.blend",
-  "sha256": "26CCEBAB8D28C271B7A55DEF3BB9D224AEEC669ADF28C5E554F73ADFE2976381",
-  "bytes": 55142363,
+  "sha256": "D61B9156BA82399C996965375B2D8668D5EC15A02074EDAA4A2A26475F8F2ED7",
+  "bytes": 55133899,
   "saved_with": [
    5,
    3,
@@ -14,7 +14,7 @@
   "exported_with_blender": "5.3.0"
  },
  "shading": "as authored: faceted stylized medium-poly tier (gc_lib.MID)",
- "mesh_prepare_secs": 6.0,
+ "mesh_prepare_secs": 3.7,
  "decimated": {
   "md_survivor": [
    300408,
@@ -33,7 +33,7 @@
    100000
   ]
  },
- "cavity_secs": 3.1,
+ "cavity_secs": 1.5,
  "room_mean_albedo": {
   "Hangar bay": 0.2118,
   "Crew corridor": 0.2481,
@@ -54,9 +54,9 @@
  "colony": {
   "objects": 1854,
   "assets": 576,
-  "render_tris_in_source": 5036257,
-  "tris_unique": 2576794,
-  "tris_instanced": 4548868,
+  "render_tris_in_source": 5036248,
+  "tris_unique": 2576787,
+  "tris_instanced": 4548859,
   "by_area": {
    "Hangar": 131,
    "Crew Corridor": 63,
@@ -351,36 +351,36 @@
  ],
  "exports": [
   {
-   "path": "G:\\nasa app\\mars_colony_revisions_wt\\assets\\colony\\colony.glb",
+   "path": "G:\\nasa app\\_work\\mp_tier\\assets\\colony\\colony.glb",
    "selected": 1854,
    "result": [
     "FINISHED"
    ],
-   "secs": 18.0,
-   "bytes": 200746292,
-   "sha256": "95A834740DBE6F96F67E82FB2DFA16BE0393DA2D7CCC4ACD6B10E3F86E6256D4",
+   "secs": 9.2,
+   "bytes": 200769972,
+   "sha256": "C6680E10B6F9CB83E5976D676C6766DFFA829D213F11DA5B14A78537871B3E6E",
    "vertex_color": "NAME",
    "vertex_color_name": "gc_cav"
   },
   {
-   "path": "G:\\nasa app\\mars_colony_revisions_wt\\assets\\colony\\environment.glb",
+   "path": "G:\\nasa app\\_work\\mp_tier\\assets\\colony\\environment.glb",
    "selected": 1035,
    "result": [
     "FINISHED"
    ],
-   "secs": 1.4,
-   "bytes": 26533988,
-   "sha256": "7C28CBEE930E9FD6111E77D5415E6722C3DC8C6CB6E2A3E6A6E8801DBF17860E",
+   "secs": 0.8,
+   "bytes": 26533976,
+   "sha256": "7E75044B9C65545A4B1DF33F48CE0AE0FF6C9759E95FCBA7F58D58FAF9613C68",
    "vertex_color": "NAME",
    "vertex_color_name": "gc_cav"
   },
   {
-   "path": "G:\\nasa app\\mars_colony_revisions_wt\\assets\\colony\\terrain.glb",
+   "path": "G:\\nasa app\\_work\\mp_tier\\assets\\colony\\terrain.glb",
    "selected": 25,
    "result": [
     "FINISHED"
    ],
-   "secs": 0.5,
+   "secs": 0.3,
    "bytes": 17114292,
    "sha256": "6B50BE10113315014527A0D527DD4D37BC66933A3E698349F1037E4B87B41923",
    "vertex_color": "NAME",
@@ -396,5 +396,5 @@
   "probes": 30,
   "environment_objects": 1060
  },
- "secs": 36.7
+ "secs": 19.5
 }
