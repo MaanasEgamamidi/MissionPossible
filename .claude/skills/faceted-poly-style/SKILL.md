@@ -94,6 +94,9 @@ demo themes with the same rules (Mars 2,054 tris, future tech 2,944, Nordic 3,55
   changed only meshes.
 - **Shared registries**: an exporter that rewrites a shared palette / material list can delete entries other tools
   own. Merge, don't overwrite.
+- **Seat things on the facets, not the smooth surface**: coarse ground facets sit tens of cm off the smooth height
+  function. Rocks, props and spawn points placed on the analytic height end up floating or buried (Mars: two big rocks
+  sank below step height and stopped blocking routes). Sample the BUILT faceted surface (Mars: `gc_terrain.facet_height`).
 - **Aliasing**: any reduction of a repeating shape (folds, ribs, slats, teeth) must keep ≥ 4 samples per period.
 - **Decimation is for organics**; hard-surface parts are rebuilt or re-tessellated, or they come out lumpy.
 - Flat shading splits vertices per face: files get bigger (Mars `colony.glb` stayed ~180 MB at 42 % of the
