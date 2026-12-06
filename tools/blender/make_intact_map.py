@@ -7,7 +7,9 @@ and are NOT put in this map.
 
 Run with the SOURCE .blend loaded; the source is never saved, the result is written as a copy:
   blender-launcher -b --factory-startup --disable-autoexec G:\\nasa app\\grand_colony\\grand_colony.blend
-        --python make_intact_map.py -- --out <intact.blend> --report <report.json>
+        --python make_intact_map.py -- --out <intact.blend> --report <report.json> [--lod render|mid]
+  --lod: the detail tier the source map was built at (build_tier_map.py); the rebuilt comms console is made at the same
+  tier, so a stylized 'mid' map gets a stylized console (default 'render').
 Then export the copy with tools\\export_from_blender.ps1 -Blend <intact.blend>.
 
 Object NAMES are kept (game data binds stations and records to them, e.g. "pr_swgr_burnt"); only the mesh and the
@@ -24,6 +26,7 @@ argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 opts = dict(zip(argv[0::2], argv[1::2]))
 OUT = opts["--out"]
 REPORT = opts.get("--report", OUT + ".json")
+LOD = opts.get("--lod", "render")
 SCRIPTS = r"G:\nasa app\grand_colony\scripts"
 
 # broken asset -> intact twin already used elsewhere in the map
@@ -50,7 +53,7 @@ REMOVE = {"pr_scorch", "pr_barrier", "pr_ext_used"}
 # rebuilt intact under the same gc_asset (no twin exists)
 REBUILD = {"cm_comms_console": "cm_comms_console_ok"}
 
-rep = {"ok": False, "started": time.strftime("%Y-%m-%d %H:%M:%S"), "source": bpy.data.filepath, "out": OUT,
+rep = {"ok": False, "started": time.strftime("%Y-%m-%d %H:%M:%S"), "source": bpy.data.filepath, "out": OUT, "lod": LOD,
        "swapped": [], "removed": [], "rebuilt": [], "lights_added": []}
 
 
@@ -177,7 +180,7 @@ try:
                                    "at": [round(v, 3) for v in o.matrix_world.translation]})
             bpy.data.objects.remove(o)
         elif a in REBUILD:
-            me = L.mesh_of(REBUILD[a], "render")
+            me = L.mesh_of(REBUILD[a], LOD)
             old_mesh = o.data.name
             o.data = me
             rep["rebuilt"].append({"object": o.name, "gc_asset": a, "builder": REBUILD[a], "mesh_from": old_mesh,

@@ -9996,9 +9996,9 @@
   },
   "terrain_outer": {
    "rgb_linear": [
-    0.468374,
-    0.166149,
-    0.090517
+    0.4662,
+    0.165496,
+    0.090182
    ],
    "hex": null,
    "emission": 0,
@@ -10006,13 +10006,13 @@
    "metallic": 0.0,
    "alpha": null,
    "alpha_source": null,
-   "note": "terrain mesh without a colour attribute; flat mean of the tiles' gc_alb (1419023 vertices)",
+   "note": "terrain mesh without a colour attribute; flat mean of the tiles' gc_alb (95819 vertices)",
    "special": true,
    "mat_class": "rock",
    "base_linear": [
-    0.468374,
-    0.166149,
-    0.090517
+    0.4662,
+    0.165496,
+    0.090182
    ],
    "rough0": 0.95,
    "metal0": 0.0,

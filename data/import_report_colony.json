@@ -1,7 +1,7 @@
 {
  "dusted": 1854,
  "embedded_kept": {},
- "external": 4621,
+ "external": 4617,
  "layers": {
   "1": 97,
   "1024": 140,
@@ -109,5 +109,5 @@
   "96": 5
  },
  "meshes": 1854,
- "surfaces": 4621
+ "surfaces": 4617
 }

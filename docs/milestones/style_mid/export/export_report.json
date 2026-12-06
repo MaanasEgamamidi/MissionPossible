@@ -1,0 +1,400 @@
+{
+ "ok": true,
+ "started": "2026-12-05 23:54:56",
+ "detail": "mid",
+ "source": {
+  "blend": "G:\\nasa app\\grand_colony_mid\\grand_colony_mid_intact.blend",
+  "sha256": "26CCEBAB8D28C271B7A55DEF3BB9D224AEEC669ADF28C5E554F73ADFE2976381",
+  "bytes": 55142363,
+  "saved_with": [
+   5,
+   3,
+   31
+  ],
+  "exported_with_blender": "5.3.0"
+ },
+ "shading": "as authored: faceted stylized medium-poly tier (gc_lib.MID)",
+ "mesh_prepare_secs": 6.0,
+ "decimated": {
+  "md_survivor": [
+   300408,
+   100000
+  ],
+  "gd_crop_corn": [
+   248172,
+   99999
+  ],
+  "gd_crop_beet": [
+   192840,
+   100000
+  ],
+  "gd_crop_chard": [
+   145968,
+   100000
+  ]
+ },
+ "cavity_secs": 3.1,
+ "room_mean_albedo": {
+  "Hangar bay": 0.2118,
+  "Crew corridor": 0.2481,
+  "Mess hall": 0.2559,
+  "Rec kitchen": 0.2967,
+  "Med Bay": 0.3367,
+  "Command Room": 0.2155,
+  "Blast-door passage": 0.1875,
+  "West bunk room": 0.2763,
+  "East quarters": 0.2477,
+  "Service corridor": 0.1733,
+  "Greenhouse": 0.2842,
+  "Airlock": 0.1812,
+  "Power Room": 0.1702,
+  "Life Support": 0.247,
+  "Pipe gallery": 0.1224
+ },
+ "colony": {
+  "objects": 1854,
+  "assets": 576,
+  "render_tris_in_source": 5036257,
+  "tris_unique": 2576794,
+  "tris_instanced": 4548868,
+  "by_area": {
+   "Hangar": 131,
+   "Crew Corridor": 63,
+   "Mess Hall": 130,
+   "Rec Kitchen": 72,
+   "Med Bay": 92,
+   "Command Room": 84,
+   "Blast-door Passage": 7,
+   "West Bunk Room": 52,
+   "East Quarters": 80,
+   "Service Corridor": 29,
+   "Greenhouse": 184,
+   "Airlock": 69,
+   "Power Room": 117,
+   "Life Support": 58,
+   "Pipe gallery": 19,
+   "Dome plaza": 42,
+   "Exterior": 63,
+   "Garden Dome": 52,
+   "Roofs": 510
+  },
+  "by_class": {
+   "floor": 387,
+   "static": 649,
+   "door": 52,
+   "deco": 604,
+   "dynamic": 161,
+   "ladder": 1
+  },
+  "doors": 24,
+  "door_leaves": 52,
+  "interactables": [
+   "board",
+   "comms",
+   "computer",
+   "food",
+   "heal",
+   "lifesupport",
+   "power",
+   "suits",
+   "survivor"
+  ],
+  "source_materials": 235
+ },
+ "environment": {
+  "exported_objects": 1060,
+  "terrain_tiles": 26,
+  "rocks_realised": 996,
+  "rock_sources": {
+   "rv_08_rock_v08": 49,
+   "rv_10_rock_v10": 47,
+   "rv_11_rock_v11": 51,
+   "rv_07_rock_v07": 51,
+   "rv_04_rock_v04": 84,
+   "rv_03_rock_v03": 67,
+   "rv_05_rock_v05": 79,
+   "rv_02_rock_v02": 80,
+   "rv_06_rock_v06": 55,
+   "rv_01_rock_v01": 67,
+   "rv_09_rock_v09": 69,
+   "rv_00_rock_v00": 77,
+   "rv_12_rock_rubble_0": 110,
+   "rv_13_rock_rubble_1": 110
+  },
+  "scatter_instances_not_realised": 0,
+  "exported_tris": 816104,
+  "terrain_tris": 173708,
+  "rock_tris_instanced": 268768,
+  "by_collection": {
+   "Glass hall": 30,
+   "Exterior decals": 7,
+   "Exterior drifts": 1,
+   "Terrain": 26,
+   "Terrain rocks (realised)": 996
+  },
+  "skipped": [
+   {
+    "name": "SFX_ground_dust",
+    "type": "MESH",
+    "materials": [
+     "SFX_ground_dust"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_devil_0",
+    "type": "MESH",
+    "materials": [
+     "SFX_devil_0"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_devil_1",
+    "type": "MESH",
+    "materials": [
+     "SFX_devil_1"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_devil_2",
+    "type": "MESH",
+    "materials": [
+     "SFX_devil_2"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_dust_sheet_0",
+    "type": "MESH",
+    "materials": [
+     "SFX_dust_sheet_0"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_dust_sheet_1",
+    "type": "MESH",
+    "materials": [
+     "SFX_dust_sheet_1"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_dust_sheet_2",
+    "type": "MESH",
+    "materials": [
+     "SFX_dust_sheet_2"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_dust_sheet_3",
+    "type": "MESH",
+    "materials": [
+     "SFX_dust_sheet_3"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_dust_sheet_4",
+    "type": "MESH",
+    "materials": [
+     "SFX_dust_sheet_4"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "SFX_motes",
+    "type": "MESH",
+    "materials": [
+     "SFX_motes"
+    ],
+    "why": "volume or emissive particle stand-in; glTF has no volumes"
+   },
+   {
+    "name": "FX_SFX_tunnel_shell",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_shell.001",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_shell.002",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside.001",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside.002",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside.003",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside.004",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside.005",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   },
+   {
+    "name": "FX_SFX_tunnel_inside.006",
+    "type": "LIGHT",
+    "why": "not a mesh (lights go to the manifest)"
+   }
+  ],
+  "geometry_nodes_on_exported_objects": {
+   "Terrain_rocks": {
+    "modifier_groups": [
+     "GC_rock_instancer"
+    ],
+    "base_tris": 0
+   }
+  },
+  "terrain_packing": {
+   "tiles_packed": 25,
+   "COLOR_0": "gc_alb rgb + gc_ma.b (bare rock)",
+   "UV": "pebble factor from gc_ma.a and gc_mb.a; gc_mb.r (hollow/ridge)",
+   "UV2": "rut offset from gc_trk.r and .b (99 = no track); gc_trk.g (metres along)",
+   "not_carried": [
+    "gc_ma.r strata weight",
+    "gc_ma.g strata palette",
+    "gc_mb.g ejecta",
+    "gc_mb.b dune profile",
+    "gc_trk.a crater floor"
+   ],
+   "mean_gc_alb_linear": [
+    0.4662,
+    0.1655,
+    0.0902
+   ],
+   "uncoloured_objects_given_flat_mean": [
+    "Terrain_outer_plain"
+   ]
+  },
+  "source_materials": [
+   "GC_glass",
+   "GC_gunmetal",
+   "GC_kit_acc_hgr",
+   "GC_kit_alu",
+   "GC_kit_fl_grate",
+   "GC_kit_hazard_k",
+   "GC_kit_hazard_y",
+   "GC_kit_ink",
+   "GC_kit_led",
+   "GC_kit_led_amb",
+   "GC_kit_led_grn",
+   "GC_kit_lower",
+   "GC_kit_rubber",
+   "GC_kit_seam",
+   "GC_kit_sign",
+   "GC_lamp_orange",
+   "GC_lamp_white",
+   "GC_offwhite",
+   "GC_sf_drift",
+   "GC_sf_hall_glass",
+   "GC_sf_hall_steel",
+   "GC_sf_print",
+   "GC_steel",
+   "GC_steel_dk",
+   "GC_terrain_basalt",
+   "GC_terrain_mars",
+   "GC_yellow",
+   "SFX_decal_scorch",
+   "SFX_decal_tracks"
+  ]
+ },
+ "unmapped_materials": {},
+ "palette_roles_kept_from_other_exports": [
+  "bp_copper",
+  "bp_crack",
+  "bp_gr_leaf_brn",
+  "bp_haze",
+  "bp_led_red",
+  "bp_pink",
+  "bp_print",
+  "bp_puddle",
+  "bp_red",
+  "bp_shard",
+  "bp_spill",
+  "bp_static",
+  "bp_static_dk",
+  "bp_vapour",
+  "bp_water"
+ ],
+ "gltf_vertex_color_modes": [
+  "MATERIAL",
+  "ACTIVE",
+  "NAME",
+  "NONE"
+ ],
+ "exports": [
+  {
+   "path": "G:\\nasa app\\mars_colony_revisions_wt\\assets\\colony\\colony.glb",
+   "selected": 1854,
+   "result": [
+    "FINISHED"
+   ],
+   "secs": 18.0,
+   "bytes": 200746292,
+   "sha256": "95A834740DBE6F96F67E82FB2DFA16BE0393DA2D7CCC4ACD6B10E3F86E6256D4",
+   "vertex_color": "NAME",
+   "vertex_color_name": "gc_cav"
+  },
+  {
+   "path": "G:\\nasa app\\mars_colony_revisions_wt\\assets\\colony\\environment.glb",
+   "selected": 1035,
+   "result": [
+    "FINISHED"
+   ],
+   "secs": 1.4,
+   "bytes": 26533988,
+   "sha256": "7C28CBEE930E9FD6111E77D5415E6722C3DC8C6CB6E2A3E6A6E8801DBF17860E",
+   "vertex_color": "NAME",
+   "vertex_color_name": "gc_cav"
+  },
+  {
+   "path": "G:\\nasa app\\mars_colony_revisions_wt\\assets\\colony\\terrain.glb",
+   "selected": 25,
+   "result": [
+    "FINISHED"
+   ],
+   "secs": 0.5,
+   "bytes": 17114292,
+   "sha256": "6B50BE10113315014527A0D527DD4D37BC66933A3E698349F1037E4B87B41923",
+   "vertex_color": "NAME",
+   "vertex_color_name": "gc_pack"
+  }
+ ],
+ "palette_roles_written": 257,
+ "manifest_counts": {
+  "objects": 1854,
+  "lights": 480,
+  "lights_in_blender_render": 427,
+  "cameras": 184,
+  "probes": 30,
+  "environment_objects": 1060
+ },
+ "secs": 36.7
+}

@@ -1,14 +1,16 @@
 # Reproducible derivative export: source .blend -> assets/colony/*.glb + data/*.json. The source file is never saved.
-#   & "G:\nasa app\mars_colony_godot\tools\export_from_blender.ps1" [-Blend <path>] [-Report <dir>]
+#   & "G:\nasa app\mars_colony_godot\tools\export_from_blender.ps1" [-Blend <path>] [-Report <dir>] [-Project <dir>] [-Detail render|game|mid]
+#   -Detail mid: export a map built at the stylized medium-poly tier (grand_colony\scripts\build_tier_map.py, skill stylized-medium-poly-map)
 param([string]$Blend = "G:\nasa app\grand_colony\grand_colony.blend",
       [string]$Project = "G:\nasa app\mars_colony_godot",
-      [string]$Report = "G:\nasa app\mars_colony_godot\docs\milestones\02_import\evidence\export")
+      [string]$Report = "G:\nasa app\mars_colony_godot\docs\milestones\02_import\evidence\export",
+      [string]$Detail = "render")
 $launcher = "$env:LOCALAPPDATA\Microsoft\WindowsApps\blender-launcher.exe"   # the Store build only starts through this alias
 $script = Join-Path $Project "tools\blender\export_colony_glb.py"
 New-Item -ItemType Directory -Force $Report | Out-Null
 Remove-Item "$Report\export_report.json" -ErrorAction SilentlyContinue
 $before = (Get-FileHash $Blend -Algorithm SHA256).Hash
-$a = @('-b', '--factory-startup', '--disable-autoexec', "`"$Blend`"", '--python', "`"$script`"", '--', '--out', "`"$Project`"", '--report', "`"$Report`"")
+$a = @('-b', '--factory-startup', '--disable-autoexec', "`"$Blend`"", '--python', "`"$script`"", '--', '--out', "`"$Project`"", '--report', "`"$Report`"", '--detail', $Detail)
 $t = Get-Date
 $p = Start-Process -FilePath $launcher -ArgumentList $a -PassThru -Wait -NoNewWindow -RedirectStandardOutput "$Report\export.stdout.txt" -RedirectStandardError "$Report\export.stderr.txt"
 $after = (Get-FileHash $Blend -Algorithm SHA256).Hash

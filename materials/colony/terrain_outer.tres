@@ -5,7 +5,7 @@
 [resource]
 resource_name = "terrain_outer"
 shader = ExtResource("1")
-shader_parameter/albedo = Color(0.71413, 0.44441, 0.33275, 1)
+shader_parameter/albedo = Color(0.71264, 0.44359, 0.33216, 1)
 shader_parameter/roughness = 0.95
 shader_parameter/metallic = 0
 shader_parameter/specular = 0.5

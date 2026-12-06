@@ -1,0 +1,5 @@
+﻿Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+BEFORE grid - surface over 4000 points: mean -0.006 m, median -0.000, 95th +1.820, max +34.067, min -37.443
+AFTER  grid - surface over 4000 points: mean +0.002 m, median -0.000, 95th +0.010, max +2.758, min -2.239
+CHANGED 129057 of 299773 probed cells (mode set, largest change 56.236 m) from all meshes; saved res://data/terrain_height.res: OK

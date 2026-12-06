@@ -9,6 +9,8 @@ What it does, all in memory:
   2. --detail render (default): keeps the bevelled, smooth-shaded meshes the Cycles renders use; the few meshes above
      --decimate-over triangles (crops, survivor, suit rack) are reduced to --decimate-to with a Decimate modifier.
      --detail game: regenerates every asset at the browser game's flat-shaded detail level instead;
+     --detail mid: like render (keeps the meshes in the file), for a map built at the stylized medium-poly tier by
+     grand_colony/scripts/build_tier_map.py --lod mid (faceted, ~24-sided round parts; see skill stylized-medium-poly-map);
   3. writes a per-corner colour attribute  gc_cav = (cavity, rounded-edge flag, part random, 1)  from the mesh's own
      curvature and the gc_edge / gc_part face attributes the build scripts store. The Godot surface shader uses it for
      grime, edge wear and per-part variation, as the Blender materials do. No texture is baked;
@@ -329,7 +331,8 @@ try:
             meshes[n] = me
         sc.collection.children.unlink(tmp_col)
         bpy.data.collections.remove(tmp_col)
-        rep["shading"] = "as authored (smooth with rounded edges)"
+        rep["shading"] = ("as authored: faceted stylized medium-poly tier (gc_lib.MID)" if DETAIL == "mid"
+                          else "as authored (smooth with rounded edges)")
     rep["mesh_prepare_secs"] = round(time.time() - t, 1)
     rep["decimated"] = decimated
 
@@ -570,7 +573,20 @@ try:
     os.makedirs(os.path.join(PROJ, "assets", "colony"), exist_ok=True)
     with open(os.path.join(PROJ, "data", "colony_manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, separators=(",", ":"))
-    with open(os.path.join(PROJ, "data", "palette.json"), "w", encoding="utf-8") as f:
+    # roles other exporters added to the shared palette (e.g. the broken-parts props, bp_*) are kept: this export only
+    # owns the roles it writes, and tools/gen_materials.py deletes the material of any role missing from the file
+    pal_path = os.path.join(PROJ, "data", "palette.json")
+    kept = []
+    if os.path.exists(pal_path):
+        try:
+            for role, rec in json.load(open(pal_path, encoding="utf-8")).get("roles", {}).items():
+                if role not in PALETTE:
+                    PALETTE[role] = rec
+                    kept.append(role)
+        except Exception as e:
+            rep["palette_merge_error"] = repr(e)
+    rep["palette_roles_kept_from_other_exports"] = sorted(kept)
+    with open(pal_path, "w", encoding="utf-8") as f:
         json.dump({"schema": 2, "source": "gc_lib.PAL / ALPHA / MATSPEC and gc_mat.CLASSES via export_colony_glb.py",
                    "note": "rgb is linear. Class parameters are the ones gc_mat._surface reads. emission is the palette's game value, not a calibrated light output.",
                    "dust_linear": list(gc_mat.DUST_LIN), "dust_roughness": gc_mat.DUST_ROUGH, "roles": PALETTE}, f, indent=1)
